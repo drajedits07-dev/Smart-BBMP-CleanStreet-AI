@@ -1,0 +1,8 @@
+{
+  "name": "Smart BBMP – CleanStreet AI",
+  "description": "AI-powered smart waste management, urban cleanliness monitoring, workforce operations, and community participation platform for Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
